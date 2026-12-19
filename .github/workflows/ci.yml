@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Set up Node dependencies
-        uses: 0xmichalis/repo-tooling/actions/setup-node@f63c7362ae240ba273adb11b32d114dff2de7f10
+        uses: 0xmichalis/repo-tooling/actions/setup-node@205f3650d4ec8169a193a2b7278c02048cea6f9e
         with:
           node-version: '22'
           package-manager: npm
@@ -45,7 +45,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Set up Node dependencies
-        uses: 0xmichalis/repo-tooling/actions/setup-node@f63c7362ae240ba273adb11b32d114dff2de7f10
+        uses: 0xmichalis/repo-tooling/actions/setup-node@205f3650d4ec8169a193a2b7278c02048cea6f9e
         with:
           node-version: '22'
           package-manager: npm
