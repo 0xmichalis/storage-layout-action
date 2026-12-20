@@ -12,7 +12,7 @@
     "format:write": "prettier --write 'src/**/*.ts' 'test/**/*.ts'"
   },
   "author": "Michalis Kargakis",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/0xmichalis/storage-layout-action.git"

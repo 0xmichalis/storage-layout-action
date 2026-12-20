@@ -186,3 +186,7 @@ listed at that base cannot be read. Storage layout JSON is limited to 64 MiB.
   hand. It also needs the forge build cache, which is on by default
   (`cache = true`), and the `--ast` build makes artifacts larger.
 - The runner needs Node.js 20+ on PATH (GitHub-hosted runners have it).
+
+## License
+
+Project-owned code is licensed under [MITNC-1.0](LICENSE). Third-party code and notices remain under their original terms.
